@@ -23,7 +23,7 @@
    ========================================================================== */
 
 window.XYB_LINKS = {
-  "generatedAt": "2026-11-26",
+  "generatedAt": "2026-12-03",
   "note": "由 _build/add_link.py 生成。家长端也能临时加，加的只存在本机浏览器里。",
   "items": [
     {
@@ -81,6 +81,13 @@ window.XYB_LINKS = {
       "subject": "综合",
       "note": "为了小宝能提前熟悉课程内容，我做了第一节课的预习链接。",
       "addedAt": "2026-10-02"
+    },
+    {
+      "url": "https://t.vdyoo.com/Cg1XvWf",
+      "title": "Food 食物单元 · 预习内容",
+      "subject": "英语",
+      "note": "食物单词 + What do you want? 句型 + oa/ow 自拼（11月19日生成）",
+      "addedAt": "2026-09-24"
     }
   ]
 };
