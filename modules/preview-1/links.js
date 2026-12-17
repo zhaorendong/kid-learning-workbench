@@ -23,7 +23,7 @@
    ========================================================================== */
 
 window.XYB_LINKS = {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-17",
   "note": "由 _build/add_link.py 生成。家长端也能临时加，加的只存在本机浏览器里。",
   "items": [
     {
@@ -95,6 +95,13 @@ window.XYB_LINKS = {
       "subject": "英语",
       "note": "Drinks 饮料单元（11月19日 v2 版）：饮料单词 + Do you want...? 句型 + oo 自拼两种读音",
       "addedAt": "2026-09-23"
+    },
+    {
+      "url": "https://t.vdyoo.com/OPWFvQe",
+      "title": "Clothes 衣服单元 · 预习内容",
+      "subject": "英语",
+      "note": "衣服鞋子单词 + Put on your... 穿衣句型 + ui/ue 自拼（11月19日生成）",
+      "addedAt": "2026-09-22"
     }
   ]
 };
